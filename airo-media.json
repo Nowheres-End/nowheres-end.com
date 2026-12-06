@@ -1,0 +1,88 @@
+{
+  "logo/horizontal": {
+    "mediaType": "logo",
+    "currentUrl": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/58014cd9-69ef-467c-888a-801c9ce227b3/session/e1c53c04-0c69-418d-ab38-43d7d872dcb2/horizontal-transparent-1ca41977-18da-41c6-aa65-6d57b2e36f95/logo-logo.png",
+    "darkSurfaceUrl": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/58014cd9-69ef-467c-888a-801c9ce227b3/session/e1c53c04-0c69-418d-ab38-43d7d872dcb2/horizontal-transparent-1ca41977-18da-41c6-aa65-6d57b2e36f95/logo-logo.png"
+  },
+  "pages/home/muse-boheme": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-home-muse-boheme-227da165.png"
+  },
+  "pages/home/muse-chloris": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-home-muse-chloris-8398ed29.png"
+  },
+  "pages/home/muse-detour": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-home-muse-detour-e4a50253.png"
+  },
+  "pages/home/hero-forest": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-home-hero-forest-a4cbae14.png"
+  },
+  "pages/home/botanical-macro": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2285799079"
+  },
+  "pages/home/absinthe-bottle": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2267355280"
+  },
+  "pages/home/louche-ritual": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2292827944"
+  },
+  "pages/home/muse-crimson": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-home-muse-crimson-39fe751b.png"
+  },
+  "logo/favicon": {
+    "mediaType": "logo",
+    "currentUrl": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/58014cd9-69ef-467c-888a-801c9ce227b3/session/2d1188f0-4ee3-4b34-848c-7dc9f4a7ad45/favicon-transparent-648295e0-a7eb-489a-b425-66bab9064877/logo-logo.png",
+    "darkSurfaceUrl": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/58014cd9-69ef-467c-888a-801c9ce227b3/session/2d1188f0-4ee3-4b34-848c-7dc9f4a7ad45/favicon-transparent-648295e0-a7eb-489a-b425-66bab9064877/logo-logo.png"
+  },
+  "pages/home/events-bg": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1702321549"
+  },
+  "pages/home/mbs3e5qqj7-1793918191530-file-4rlek7zixd": {
+    "mediaType": "image",
+    "currentUrl": "https://mbs3e5qqj7.agent.c24.airoapp.ai/files/uploads/mbs3e5qqj7/mbs3e5qqj7_1793918191530_file_4rlEK7ZiXd.png?sig=uR4_mJPm0tM6QjrbbYBiypsHh7zonOkiIxWNk81gY2k&exp=1794004641"
+  },
+  "imported/image-1793918351406": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2249929752"
+  },
+  "imported/image-1793920977010": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1343079406"
+  },
+  "imported/image-1793920988021": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1453922079"
+  },
+  "imported/image-1793921008120": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-home-muse-boheme-6b864c40.png"
+  },
+  "imported/image-1793921029692": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1295722575"
+  },
+  "uploads/hero-mbs3e5qqj7-1793922741215-file-txbonjxr3g": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-mbs3e5qqj7-1793922741215-file-txbonjxr3g-259f0ee4.png"
+  },
+  "pages/events/event-1-hero": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-events-event-1-hero-259f0ee4.png"
+  },
+  "imported/image-1793925282964": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1226559842"
+  },
+  "pages/story/hero": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1496089609"
+  }
+}
