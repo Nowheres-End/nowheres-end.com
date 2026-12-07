@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://nowheres-end.com/sitemap.xml
