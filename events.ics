@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nowheres End//Events//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Nowhere’s End Events
+X-WR-CALDESC:Confirmed tastings and appearances from Nowhere’s End
+SOURCE:https://nowheres-end.github.io/nowheres-end.com/events.ics
+BEGIN:VTIMEZONE
+TZID:Etc/UTC
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0000
+TZOFFSETTO:+0000
+TZNAME:UTC
+END:STANDARD
+END:VTIMEZONE
+END:VCALENDAR
